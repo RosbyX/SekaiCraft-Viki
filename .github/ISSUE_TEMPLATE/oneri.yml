@@ -1,0 +1,19 @@
+name: Öneri / Suggestion
+description: Moda eklenmesini veya değişmesini istediğin bir şey / An idea for the mod
+title: "[Öneri] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Her öneri için ayrı bir kayıt aç. / One idea per report, please.
+  - type: textarea
+    id: oneri
+    attributes:
+      label: Önerin nedir? / What is your idea?
+    validations:
+      required: true
+  - type: textarea
+    id: neden
+    attributes:
+      label: Oyunu nasıl güzelleştirir? / Why would it make the mod better?

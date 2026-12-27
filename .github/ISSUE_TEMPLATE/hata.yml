@@ -1,0 +1,57 @@
+name: Hata bildir / Bug report
+description: Oyunda yanlış çalışan bir şeyi bildir / Report something that does not work
+title: "[Hata] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Türkçe veya İngilizce yazabilirsin. Hikâyeyi bozan bilgileri başlığa yazma. E-posta, şifre gibi kişisel bilgilerini paylaşma: bu sayfayı herkes görür.
+        You can write in Turkish or English. Keep story spoilers out of the title. Do not share personal information: this page is public.
+  - type: textarea
+    id: olay
+    attributes:
+      label: Ne oldu? / What happened?
+      placeholder: Beceriyi kullanınca oyun dondu...
+    validations:
+      required: true
+  - type: textarea
+    id: adimlar
+    attributes:
+      label: Ne yaparken oldu? / Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: surum
+    attributes:
+      label: SekaiCraft sürümü / version
+      placeholder: 1.2.0
+    validations:
+      required: true
+  - type: dropdown
+    id: oyun
+    attributes:
+      label: Nasıl oynuyordun? / How were you playing?
+      options:
+        - Tek kişilik / Singleplayer
+        - Arkadaşımla (LAN) / With a friend (LAN)
+        - Sunucu / Server
+    validations:
+      required: true
+  - type: input
+    id: sinif
+    attributes:
+      label: Sınıfın ve seviyen / Class and level
+      placeholder: Kılıç Savaşçısı, 40
+  - type: textarea
+    id: modlar
+    attributes:
+      label: Başka modların var mı? / Other mods installed
+  - type: textarea
+    id: ek
+    attributes:
+      label: Ekran görüntüsü veya çökme kaydı / Screenshots or crash report
+      description: Oyun çöktüyse crash-reports klasöründeki son dosyayı buraya sürükle. / If the game crashed, drag in the newest file from the crash-reports folder.
